@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SocietyPro - Contact Us</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+font-family:Arial;
+}
+
+.brand-logo {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  margin-bottom:16px;
+}
+.brand-icon { font-size:24px; }
+.brand-name {
+  color:#ffffff;
+  font-size:22px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+/* Background */
+
+body{
+background-image:url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+background-size:cover;
+background-position:center;
+height:100vh;
+}
+
+/* Navbar */
+
+nav{
+background:#0a1f44;
+padding:15px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.6);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+/* Container */
+
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:85vh;
+}
+
+/* Contact box */
+
+.contact-box{
+width:350px;
+padding:30px;
+border-radius:15px;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+text-align:center;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+animation:fade 1.5s;
+}
+
+/* Animation */
+
+@keyframes fade{
+from{
+opacity:0;
+transform:scale(0.8);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.contact-box h2{
+margin-bottom:20px;
+}
+
+/* Inputs */
+
+input,textarea{
+width:90%;
+padding:10px;
+margin:8px;
+border:none;
+border-radius:20px;
+outline:none;
+}
+
+/* Button */
+
+button{
+width:95%;
+padding:10px;
+border:none;
+border-radius:20px;
+background:#0a1f44;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#123b8a;
+transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+color:white;
+padding:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+<a href="contact.html">Contact</a>
+  <div class="brand-logo">
+    <span class="brand-icon">🏘️</span>
+    <span class="brand-name">SocietyPro</span>
+  </div>
+</nav>
+
+<div class="container">
+
+<div class="contact-box">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="text" placeholder="Phone Number">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 SocietyPro. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
